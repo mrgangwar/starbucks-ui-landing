@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Starbucks Coffee Company</title>
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo" data-aos="fade-right">
+                <img src="images/logo.png" alt="Starbucks Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="search-btn"><i class="fas fa-search"></i></a>
+                <a href="#" class="cart-btn"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 data-aos="fade-up" data-aos-delay="100">It's not just Coffee<br>It's <span class="highlight">Starbucks</span></h1>
+                <p data-aos="fade-up" data-aos-delay="200">Experience the finest coffee crafted with passion and care. Every cup tells a story of quality, sustainability, and excellence.</p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                    <button class="btn-primary">ORDER NOW</button>
+                    <button class="btn-secondary">LEARN MORE</button>
+                </div>
+                <div class="social-links" data-aos="fade-up" data-aos-delay="400">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <div class="coffee-showcase">
+                    <div class="cup-container green active">
+                        <img src="images/green.png" alt="Green Cup" class="coffee-cup">
+                    </div>
+                    <div class="cup-container orange">
+                        <img src="images/orange.png" alt="Orange Cup" class="coffee-cup">
+                    </div>
+                    <div class="cup-container pink">
+                        <img src="images/pink.png" alt="Pink Cup" class="coffee-cup">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="color-selector" data-aos="fade-up">
+            <p>Select your favorite:</p>
+            <div class="color-options">
+                <button class="color-btn green active" data-color="green"></button>
+                <button class="color-btn orange" data-color="orange"></button>
+                <button class="color-btn pink" data-color="pink"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Our Services</h2>
+            <p>Discover what makes us special</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon">
+                    <i class="fas fa-coffee"></i>
+                </div>
+                <h3>Premium Coffee</h3>
+                <p>Hand-selected beans from the world's finest roasters, roasted to perfection.</p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Sustainable Sourcing</h3>
+                <p>Ethically sourced beans supporting farmers and communities around the world.</p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <h3>Cozy Ambience</h3>
+                <p>Warm and inviting spaces designed for you to relax and enjoy your coffee.</p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>Fast Delivery</h3>
+                <p>Fresh coffee delivered to your doorstep within hours of roasting.</p>
+                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Our Menu</h2>
+            <p>Explore our delicious offerings</p>
+        </div>
+        <div class="menu-tabs" data-aos="fade-up">
+            <button class="tab-btn active" data-tab="coffee">Coffee</button>
+            <button class="tab-btn" data-tab="tea">Tea</button>
+            <button class="tab-btn" data-tab="frappuccino">Frappuccino</button>
+            <button class="tab-btn" data-tab="bakery">Bakery</button>
+        </div>
+        <div class="menu-items">
+            <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                <div class="menu-item-image">
+                    <img src="images/green.png" alt="Caramel Macchiato">
+                </div>
+                <div class="menu-item-info">
+                    <h4>Caramel Macchiato</h4>
+                    <p>Espresso, vanilla, steamed milk, caramel drizzle</p>
+                    <div class="menu-item-price">
+                        <span class="price">$5.95</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                <div class="menu-item-image">
+                    <img src="images/orange.png" alt="Pumpkin Spice Latte">
+                </div>
+                <div class="menu-item-info">
+                    <h4>Pumpkin Spice Latte</h4>
+                    <p>Espresso, pumpkin, cinnamon, steamed milk</p>
+                    <div class="menu-item-price">
+                        <span class="price">$6.45</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="menu-item-image">
+                    <img src="images/pink.png" alt="Pink Drink">
+                </div>
+                <div class="menu-item-info">
+                    <h4>Pink Drink</h4>
+                    <p>Strawberry acai, coconut milk, strawberry pieces</p>
+                    <div class="menu-item-price">
+                        <span class="price">$5.45</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="menu-item-image">
+                    <img src="images/green.png" alt="Mocha Frappuccino">
+                </div>
+                <div class="menu-item-info">
+                    <h4>Mocha Frappuccino</h4>
+                    <p>Coffee, mocha sauce, milk, ice, whipped cream</p>
+                    <div class="menu-item-price">
+                        <span class="price">$5.95</span>
+                        <button class="add-btn"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Pricing Plans</h2>
+            <p>Choose the perfect plan for you</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="pricing-header">
+                    <h3>Basic</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">9.99</span>
+                        <span class="period">/month</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 5 Free Drinks</li>
+                    <li><i class="fas fa-check"></i> Birthday Reward</li>
+                    <li><i class="fas fa-check"></i> Mobile Order</li>
+                    <li><i class="fas fa-times"></i> Free Refills</li>
+                    <li><i class="fas fa-times"></i> Exclusive Merchandise</li>
+                </ul>
+                <button class="pricing-btn">Get Started</button>
+            </div>
+            <div class="pricing-card popular" data-aos="fade-up" data-aos-delay="200">
+                <div class="popular-badge">Most Popular</div>
+                <div class="pricing-header">
+                    <h3>Premium</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">19.99</span>
+                        <span class="period">/month</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> 15 Free Drinks</li>
+                    <li><i class="fas fa-check"></i> Birthday Reward</li>
+                    <li><i class="fas fa-check"></i> Mobile Order</li>
+                    <li><i class="fas fa-check"></i> Free Refills</li>
+                    <li><i class="fas fa-times"></i> Exclusive Merchandise</li>
+                </ul>
+                <button class="pricing-btn">Get Started</button>
+            </div>
+            <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="pricing-header">
+                    <h3>Elite</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">29.99</span>
+                        <span class="period">/month</span>
+                    </div>
+                </div>
+                <ul class="pricing-features">
+                    <li><i class="fas fa-check"></i> Unlimited Drinks</li>
+                    <li><i class="fas fa-check"></i> Birthday Reward</li>
+                    <li><i class="fas fa-check"></i> Mobile Order</li>
+                    <li><i class="fas fa-check"></i> Free Refills</li>
+                    <li><i class="fas fa-check"></i> Exclusive Merchandise</li>
+                </ul>
+                <button class="pricing-btn">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header" data-aos="fade-up">
+            <h2>Contact Us</h2>
+            <p>We'd love to hear from you</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>123 Coffee Street, Seattle, WA 98101</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (800) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>hello@starbucks.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>Mon-Fri: 6AM - 10PM<br>Sat-Sun: 7AM - 11PM</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" data-aos="fade-left">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <select>
+                        <option value="">Select Subject</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="feedback">Feedback</option>
+                        <option value="support">Support</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="Starbucks Logo">
+                <p>To inspire and nurture the human spirit – one person, one cup and one neighborhood at a time.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="newsletter">
+                    <h4>Newsletter</h4>
+                    <form>
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Starbucks Coffee Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            delay: 100,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>
